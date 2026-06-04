@@ -42,3 +42,5 @@ Follow these quick steps to get the app running on your machine:
    ```bash
    npx create-react-app random-number-generator
    cd random-number-generator
+   npm install
+   npm start
